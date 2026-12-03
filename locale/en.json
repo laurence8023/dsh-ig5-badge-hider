@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "IG5 badge hider",
+    "description": "Hides the Infinite Gen 5 composer badge with a single CSS rule. The badge leaves the layout; nothing is patched or reconfigured.",
+    "detail": "docs/DETAIL.md"
+  }
+}

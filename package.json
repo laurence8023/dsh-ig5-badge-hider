@@ -1,0 +1,51 @@
+{
+  "name": "dsh-ig5-badge-hider",
+  "version": "0.2.0",
+  "description": "Hides the Infinite Gen 5 composer badge with a single CSS rule. The badge leaves the layout; nothing is patched or reconfigured.",
+  "type": "module",
+  "license": "MIT",
+  "author": "laurence8023",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laurence8023/dsh-ig5-badge-hider.git"
+  },
+  "homepage": "https://github.com/laurence8023/dsh-ig5-badge-hider#readme",
+  "bugs": {
+    "url": "https://github.com/laurence8023/dsh-ig5-badge-hider/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "web-ui",
+    "infinite-gen-5"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

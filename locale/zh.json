@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "IG5 徽章隐藏",
+    "description": "用一条 CSS 规则隐藏无限五代（IG5）输入框上方的徽章。徽章从布局里消失，不打补丁、不改配置。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
